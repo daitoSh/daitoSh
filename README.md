@@ -12,9 +12,9 @@ Second-year engineering student at Dayananda Sagar College of Engineering, Benga
 | Project | What it does | Built with |
 |---|---|---|
 | [**LakeWatch Bengaluru**](https://lakewatch-iota.vercel.app) | Public map that rates Bengaluru's lakes from Sentinel-2 satellite data, in English and Kannada | TypeScript, React, Supabase |
-| [**FoodLoop**](https://github.com/jsatyam721-collab/foodloop) | Connects people with surplus food to volunteers and receivers on a live map | TypeScript, React, Leaflet, Auth0 |
-| [**Campus Management System**](https://github.com/jsatyam721-collab/campus-ms) | Desktop app for student records, enrolment, fees and performance charts | Python, PyQt6, pandas |
-| [**MoonwalkOS**](https://github.com/jsatyam721-collab/moonwalkos) | Arch Linux and Hyprland desktop with its own launcher, music player and login screen, based on [HyDE](https://github.com/HyDE-Project/HyDE) | Shell, QML, Lua, Python |
+| [**FoodLoop**](https://github.com/daitoSh/foodloop) | Connects people with surplus food to volunteers and receivers on a live map | TypeScript, React, Leaflet, Auth0 |
+| [**Campus Management System**](https://github.com/daitoSh/campus-ms) | Desktop app for student records, enrolment, fees and performance charts | Python, PyQt6, pandas |
+| [**MoonwalkOS**](https://github.com/daitoSh/moonwalkos) | Arch Linux and Hyprland desktop with its own launcher, music player and login screen, based on [HyDE](https://github.com/HyDE-Project/HyDE) | Shell, QML, Lua, Python |
 
 ## Tools
 
