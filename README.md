@@ -2,6 +2,8 @@
 
 Second-year engineering student at Dayananda Sagar College of Engineering, Bengaluru. I build web apps, desktop tools and Linux setups, and I'm now learning Go and Kubernetes by contributing to cloud-native open source.
 
+**[See my portfolio](https://satyam-portfolio-theta-lovat.vercel.app)**
+
 ## Now
 
 - **Building `crashpoint`**, a Go library that crashes a Kubernetes reconciler after each API write and checks that it recovers. Early stage.
