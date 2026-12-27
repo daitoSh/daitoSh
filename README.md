@@ -1,4 +1,4 @@
-# Satyam Jha
+<img src="assets/hero.svg" width="100%" alt="Satyam Jha. I crash Kubernetes controllers to see if they recover. An animated delivery pipeline: push, build and test pass, the deploy is killed, restarts and recovers.">
 
 Second-year engineering student at Dayananda Sagar College of Engineering, Bengaluru. I build web apps, desktop tools and Linux setups, and I'm now learning Go and Kubernetes by contributing to cloud-native open source.
 
@@ -6,6 +6,8 @@ Second-year engineering student at Dayananda Sagar College of Engineering, Benga
 
 - **Building `crashpoint`**, a Go library that crashes a Kubernetes reconciler after each API write and checks that it recovers. Early stage.
 - **Contributing to Prometheus:** [#20623](https://github.com/prometheus/prometheus/pull/20623), a docs fix for the UI build instructions (in review).
+
+<img src="assets/quotes.svg" width="100%" alt="Everything fails, all the time (Werner Vogels). Hope is not a strategy (traditional SRE saying). Talk is cheap. Show me the code (Linus Torvalds). You build it, you run it (Werner Vogels). If it hurts, do it more frequently (Jez Humble and David Farley).">
 
 ## Projects
 
